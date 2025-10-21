@@ -1,0 +1,58 @@
+.list-title {
+    font-size: 24px;
+    margin-bottom: 16px;
+    margin-left:50px;
+    color: #333;
+}
+
+.list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 12px;
+    margin-bottom: 6px;
+    border-radius: 4px;
+    background-color: #f9f9f9;
+}
+
+.list button {
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.list button:hover {
+    background-color: #cc0000;
+}
+
+.todo-form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.todo-form input {
+  flex: 1;
+  margin-left: 50px;
+  margin-right: 2px;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.todo-form button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  margin-right:10px;
+  padding: 8px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.todo-form button:hover {
+  background-color: #0056b3;
+}
